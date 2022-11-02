@@ -7,7 +7,7 @@ import com.loiane.enums.Status;
 import jakarta.persistence.AttributeConverter;
 import jakarta.persistence.Converter;
 
-@Converter(autoApply = true) // JPA will automatically apply the conversion logic to all mapped attributes
+@Converter(autoApply = true)
 public class StatusConverter implements AttributeConverter<Status, String> {
 
     @Override
